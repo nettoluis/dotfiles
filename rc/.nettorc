@@ -1,0 +1,20 @@
+fortune | cowsay -f stegosaurus
+alias cep="cd /mnt/c/Users/luisn/OneDrive/Documentos/estudo/programacao/java/cep"
+alias p=python3
+alias bandit='ssh bandit0@bandit.labs.overthewire.org -p 2220'
+alias p1='ssh luis.netto@150.165.85.78 -p 2201'
+alias mt='ssh luis.netto@150.165.85.94 -p 2201'
+alias c='cd /mnt/c/Users/luisn/OneDrive/Documentos/estudo/programacao/C/'
+alias musga='cd /mnt/c/Users/luisn/OneDrive/Documentos/deposito/Músicas/'
+alias python='cd /mnt/c/Users/luisn/OneDrive/Documentos/estudo/programacao/python/'
+alias j='cd /mnt/c/Users/luisn/OneDrive/Documentos/estudo/programacao/java/'
+alias lp2='cd /mnt/c/Users/luisn/OneDrive/Documentos/estudo/programacao/java/lp2/'
+alias fcc='cd /mnt/c/Users/luisn/OneDrive/Documentos/estudo/programacao/python/freeCodeCamp/'
+alias tree='tree -a'
+alias ls='ls -a'
+alias lcc='ssh luis.goncalves.da.rocha.netto@kirk.lcc.ufcg.edu.br -p 23456'
+PS1='\[\e[0;33m\]luis.netto@pc:\W\$ \[\e[0m\]'
+if [ -z "$TMUX" ]; then
+  tmux attach || tmux new
+fi
+source ~/.dirlididirc
