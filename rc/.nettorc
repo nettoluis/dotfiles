@@ -1,4 +1,4 @@
-fortune | cowsay -f stegosaurus
+fortune | figlet
 if [ -z "$TMUX" ]; then
   tmux attach || tmux new
 fi
