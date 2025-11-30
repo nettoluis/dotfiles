@@ -116,3 +116,4 @@ if ! shopt -oq posix; then
   fi
 fi
 source ~/dotfiles/rc/.nettorc
+export PATH=$PATH:$HOME/go/bin

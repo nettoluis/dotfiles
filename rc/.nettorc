@@ -1,4 +1,3 @@
-fortune | figlet
 if [ -z "$TMUX" ]; then
   tmux attach || tmux new
 fi
