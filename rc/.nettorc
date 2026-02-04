@@ -1,4 +1,3 @@
 if [ -z "$TMUX" ]; then
   tmux attach || tmux new
 fi
-source ~/tst-p2/tst-p2
