@@ -22,7 +22,7 @@ opt.ignorecase = true -- Ignorar maiúsculas/minúsculas na busca...
  opt.cursorline = true         -- Destaca a linha atual do cursor.
  opt.splitright = true         -- Abre novos splits verticais à direita.
  opt.splitbelow = true         -- Abre novos splits horizontais abaixo.
- opt.wrap = false              -- Desabilita o word wrap.
+ opt.wrap = true              -- Desabilita o word wrap.
 --  [[ Backups ]]
 opt.swapfile = false -- Não criar arquivos de swap
 opt.backup = false   -- Não criar arquivos de backup
