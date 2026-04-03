@@ -3,3 +3,4 @@ if [ -z "$TMUX" ]; then
 fi
 alias ff='fastfetch'
 alias p='python3'
+alias zzz='systemctl suspend'
