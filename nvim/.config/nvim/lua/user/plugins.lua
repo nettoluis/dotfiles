@@ -15,7 +15,7 @@ vim.opt.rtp:prepend(lazypath)
 
 -- Lista de plugins
 local plugins = {
-    -- Tema (um dos mais populares)
+    -- Tema
     {
         "folke/tokyonight.nvim",
         lazy = false,
@@ -46,47 +46,6 @@ local plugins = {
             require('nvim-tree').setup()
             -- Atalho para abrir/fechar o nvim-tree
             vim.keymap.set('n', '<Leader>e', '<cmd>NvimTreeToggle<CR>', { desc = "Abrir explorador de arquivos" })
-        end,
-    },
-
-    -- [[ Fuzzy Finder (Telescope) ]] -- ADICIONADO AQUI
-    {
-        'nvim-telescope/telescope.nvim',
-        tag = '0.1.5',
-        dependencies = {
-            'nvim-lua/plenary.nvim',
-            -- Extensão para performance (compilada)
-            { 'nvim-telescope/telescope-fzf-native.nvim', build = 'make' }
-        },
-        config = function()
-            local telescope = require('telescope')
-            local actions = require('telescope.actions')
-
-            telescope.setup({
-                defaults = {
-                    mappings = {
-                        i = { -- Modo de Inserção
-                            ["<esc>"] = actions.close,
-                            ["<C-j>"] = actions.move_selection_next,
-                            ["<C-k>"] = actions.move_selection_previous,
-                        },
-                        n = { -- Modo Normal
-                            ["q"] = actions.close,
-                        },
-                    },
-                },
-                extensions = {
-                    fzf = {
-                        fuzzy = true,
-                        override_generic_sorter = true,
-                        override_file_sorter = true,
-                        case_mode = "smart_case",
-                    },
-                },
-            })
-
-            -- Carrega a extensão de performance
-            telescope.load_extension('fzf')
         end,
     },
 }
