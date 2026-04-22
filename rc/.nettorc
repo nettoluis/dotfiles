@@ -4,3 +4,4 @@ fi
 alias ff='fastfetch'
 alias p='python3'
 alias zzz='systemctl suspend'
+alias activate='source .env/bin/activate'
